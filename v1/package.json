@@ -6,7 +6,8 @@
 		"dev": "next dev -p 3050",
 		"build": "next build",
 		"start": "next start",
-		"lint": "next lint"
+		"lint": "next lint",
+		"test": "node --test utils/*.test.ts"
 	},
 	"engines": {
 		"node": ">=20.0.0 "
